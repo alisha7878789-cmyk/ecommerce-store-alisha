@@ -32,47 +32,7 @@ src/app/
   app.component.ts               # root layout + cart drawer
 ```
 
-## Run locally
 
-```bash
-npm install
-npm start
-```
 
-Then open http://localhost:4200
-
-## Build for production
-
-```bash
-npm run build
-```
-
-Output is written to `dist/alisha-balouch-store`.
-
-## Git setup
-
-```bash
-git init
-git add .
-git commit -m "Initial commit: Alisha Balouch Store Angular app"
-git branch -M main
-git remote add origin https://github.com/<your-username>/alisha-balouch-store.git
-git push -u origin main
-```
-
-Make sure the repository is set to **Public** on GitHub (Settings → General → Danger Zone → Change visibility).
-
-## Deploy to Vercel
-
-1. Create a free account at https://vercel.com and sign in with GitHub.
-2. Click **Add New → Project** and import the `alisha-balouch-store` repo.
-3. Vercel auto-detects Angular. Use these settings if asked:
-   - **Build Command:** `npm run build`
-   - **Output Directory:** `dist/alisha-balouch-store/browser`
-     (for older Angular CLI versions without the `application` builder, use `dist/alisha-balouch-store`)
-4. Click **Deploy**. Vercel will give you a live URL like `https://alisha-balouch-store.vercel.app`.
-
-## Submission checklist
-
-- [ ] GitHub repo URL (public)
-- [ ] Vercel deployment URL
+- [https://github.com/alisha7878789-cmyk/ecommerce-store-alisha ] GitHub repo URL (public):
+- [ https://ecommerce-store-alisha.vercel.app/] Vercel deployment URL:
